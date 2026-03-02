@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SplatPlayer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="viewport"></div>
+
+    <!-- Controls overlay -->
+    <div id="controls">
+      <div id="toolbar">
+        <button id="btn-open" title="Open folder (Cmd+O)">Open Folder</button>
+        <button id="btn-prev" title="Previous frame" disabled>&lt;</button>
+        <button id="btn-play" title="Play/Pause (Space)" disabled>Play</button>
+        <button id="btn-next" title="Next frame" disabled>&gt;</button>
+        <span id="frame-info">No sequence loaded</span>
+        <label id="fps-label">
+          FPS: <input type="number" id="fps-input" value="24" min="1" max="120" step="1" />
+        </label>
+        <label id="depth-scale-label">
+          DEPTH SCALE: <input type="range" id="depth-scale-input" value="0.5" min="0" max="1" step="0.01" />
+        </label>
+      </div>
+      <div id="timeline-container">
+        <input type="range" id="timeline" min="0" max="0" value="0" disabled />
+      </div>
+    </div>
+
+    <!-- Loading overlay -->
+    <div id="loading" class="hidden">
+      <div id="loading-text">Loading...</div>
+      <div id="loading-bar-container">
+        <div id="loading-bar"></div>
+      </div>
+    </div>
+
+    <!-- Drop zone overlay -->
+    <div id="drop-zone" class="hidden">
+      <div id="drop-zone-text">Drop .ply folder here</div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
