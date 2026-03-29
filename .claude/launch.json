@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "splatplayer-standalone",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "src", "--listen", "3000", "--no-clipboard"],
+      "port": 3000
+    }
+  ]
+}

@@ -159,18 +159,9 @@ function displayFrame(data) {
 // ── Sequence Loading ──
 
 async function openFolder() {
-  const tauriDialog = window.__TAURI__.dialog;
-  if (!tauriDialog) {
-    console.error('Tauri dialog plugin not available');
-    return;
-  }
-
   try {
-    const selected = await tauriDialog.open({
-      directory: true,
-      multiple: false,
-      title: 'Select folder containing .ply sequence',
-    });
+    const invoke = window.__TAURI__.core.invoke;
+    const selected = await invoke('pick_folder');
     if (selected) {
       await loadSequence(selected);
     }

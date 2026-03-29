@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Splat</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #1a1a2e;
+            color: #fff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            padding: 3rem 1.5rem;
+        }
+
+        .container {
+            max-width: 640px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+            color: #fff;
+        }
+
+        .subtitle {
+            color: #4fc3f7;
+            font-size: 0.95rem;
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #4fc3f7;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 1rem;
+            font-size: 0.95rem;
+        }
+
+        a {
+            color: #4fc3f7;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .effective {
+            margin-top: 3rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #2a2a4e;
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        code {
+            background: #2a2a4e;
+            padding: 0.15em 0.4em;
+            border-radius: 3px;
+            font-size: 0.9em;
+            color: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Splat for macOS</p>
+
+        <h2>Overview</h2>
+        <p>Splat is a desktop application for playing Gaussian Splat (.ply) 3D sequences. It is designed to work offline and does not collect, store, or transmit any personal data.</p>
+
+        <h2>Data Collection</h2>
+        <p>Splat collects no personal information. There are no user accounts, no analytics, no telemetry, no cookies, and no tracking of any kind.</p>
+
+        <h2>Local File Access</h2>
+        <p>The app reads <code>.ply</code> files from your local filesystem using native file dialogs (Tauri v2). Files are processed entirely on your machine. No file data is uploaded, shared, or transmitted to any server.</p>
+
+        <h2>Network Activity</h2>
+        <p>Splat makes no network requests with one exception: on launch, the app loads the Three.js library from <a href="https://unpkg.com">unpkg.com</a>, a public CDN. This is a standard resource load — Splat itself sends no data to unpkg or any other service. The CDN provider may log standard HTTP request metadata (IP address, user agent) per their own privacy policy, but Splat has no access to or control over that data.</p>
+        <p>Beyond this single CDN load, the app makes zero network requests.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>Splat does not integrate with any third-party analytics, advertising, or data processing services.</p>
+
+        <h2>Children's Privacy</h2>
+        <p>Splat does not collect data from anyone, including children.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>If this policy changes, the updated version will be posted at this URL with a revised effective date.</p>
+
+        <h2>Contact</h2>
+        <p>Questions about this policy: <a href="mailto:ciamac@ciamac.com">ciamac@ciamac.com</a></p>
+
+        <p class="effective">Effective date: March 24, 2026 &middot; Developer: Ciamac Parhizi</p>
+    </div>
+</body>
+</html>

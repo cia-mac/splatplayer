@@ -1,5 +1,21 @@
 use std::fs;
 use std::path::Path;
+use tauri_plugin_dialog::DialogExt;
+
+/// Open a native folder picker dialog. Returns the selected path or null.
+#[tauri::command]
+async fn pick_folder(app: tauri::AppHandle) -> Result<Option<String>, String> {
+    let (tx, rx) = std::sync::mpsc::channel();
+    app.dialog()
+        .file()
+        .set_title("Select folder containing .ply sequence")
+        .pick_folder(move |folder_path| {
+            let result = folder_path.map(|p| p.to_string());
+            let _ = tx.send(result);
+        });
+    rx.recv()
+        .map_err(|e| format!("Dialog error: {}", e))
+}
 
 /// Scan a directory for .ply files and return sorted filenames.
 #[tauri::command]
@@ -48,7 +64,7 @@ pub fn run() {
     tauri::Builder::default()
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_dialog::init())
-        .invoke_handler(tauri::generate_handler![scan_directory, read_ply_file])
+        .invoke_handler(tauri::generate_handler![pick_folder, scan_directory, read_ply_file])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");
 }

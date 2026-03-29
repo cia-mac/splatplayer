@@ -1,4 +1,4 @@
-# SplatPlayer
+# Splat
 
 Open-source desktop app for playing temporal Gaussian Splat sequences as navigable 3D video.
 
@@ -24,8 +24,8 @@ Built with [Tauri v2](https://tauri.app/) + [Three.js](https://threejs.org/) + R
 
 ```bash
 # Clone the repo
-git clone https://github.com/cia-mac/splatplayer.git
-cd splatplayer
+git clone https://github.com/cia-mac/splat.git
+cd splat
 
 # Install dependencies
 npm install
@@ -36,7 +36,7 @@ npm run tauri dev
 
 ## PLY Format
 
-SplatPlayer supports binary little-endian PLY files with Gaussian Splat properties:
+Splat supports binary little-endian PLY files with Gaussian Splat properties:
 
 - `x, y, z` — position
 - `f_dc_0, f_dc_1, f_dc_2` — spherical harmonic DC color
@@ -47,7 +47,7 @@ SplatPlayer supports binary little-endian PLY files with Gaussian Splat properti
 ## Project Structure
 
 ```
-splatplayer/
+splat/
 ├── src/                    # Frontend (vanilla JS)
 │   ├── index.html          # Main HTML
 │   ├── app.js              # Three.js renderer + playback logic

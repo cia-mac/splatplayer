@@ -1,5 +1,5 @@
 [package]
-name = "splatplayer"
+name = "splat"
 version = "0.1.0"
 description = "Open-source desktop app for playing temporal Gaussian Splat sequences as navigable 3D video"
 authors = ["cia-mac"]
@@ -7,7 +7,7 @@ edition = "2021"
 license = "MIT"
 
 [lib]
-name = "splatplayer_lib"
+name = "splat_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [build-dependencies]

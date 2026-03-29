@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "SplatPlayer",
+  "productName": "Splat",
   "version": "0.1.0",
   "identifier": "com.ciamac.splatplayer",
   "build": {
@@ -10,7 +10,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "SplatPlayer",
+        "title": "Splat",
         "width": 1280,
         "height": 800,
         "minWidth": 800,
