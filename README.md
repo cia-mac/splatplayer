@@ -24,8 +24,8 @@ Built with [Tauri v2](https://tauri.app/) + [Three.js](https://threejs.org/) + R
 
 ```bash
 # Clone the repo
-git clone https://github.com/cia-mac/splat.git
-cd splat
+git clone https://github.com/cia-mac/splatplayer.git
+cd splatplayer
 
 # Install dependencies
 npm install
@@ -47,7 +47,7 @@ Splat supports binary little-endian PLY files with Gaussian Splat properties:
 ## Project Structure
 
 ```
-splat/
+splatplayer/
 ├── src/                    # Frontend (vanilla JS)
 │   ├── index.html          # Main HTML
 │   ├── app.js              # Three.js renderer + playback logic
